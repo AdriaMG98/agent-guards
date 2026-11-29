@@ -1,0 +1,13 @@
+{
+  "name": "agent-guards",
+  "version": "1.0.0",
+  "description": "Hooks deterministas que frenan a un agente de IA antes de una acción sin vuelta atrás: push a main, force-push, despliegues, borrados recursivos y ficheros .env.",
+  "license": "MIT",
+  "author": "Adrià Martínez",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "bash pruebas/guardias.sh",
+    "demo": "bash demo/demo.sh"
+  }
+}
